@@ -1,0 +1,1 @@
+import{o as e}from"./storage.Bzou_OIN.js";var t=e();document.querySelectorAll(`[data-id]`).forEach(e=>{let n=t.progress[e.dataset.id];n?.attempts&&(e.querySelector(`[data-status]`).textContent=`✓ تدرّبت ${n.attempts} مرة`+(t.totals[e.dataset.id]==null?``:` · ${t.totals[e.dataset.id]}/100`))});

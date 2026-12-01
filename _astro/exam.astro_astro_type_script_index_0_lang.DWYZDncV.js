@@ -1,0 +1,1 @@
+import{c as e}from"./storage.Bzou_OIN.js";e(`exam`);var t=document.getElementById(`marks`),n=new IntersectionObserver(t=>{t.some(e=>e.isIntersecting)&&(e(`marks`),n.disconnect())},{threshold:.6});n.observe(t);
